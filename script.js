@@ -16,7 +16,7 @@ if (bookingForm) {
     event.preventDefault();
     const data = new FormData(bookingForm);
     const message = [
-      "New taxi booking enquiry",
+      "New Melbourne taxi booking enquiry",
       `Name: ${data.get("name")}`,
       `Phone: ${data.get("phone")}`,
       `Service: ${data.get("service")}`,
@@ -24,11 +24,13 @@ if (bookingForm) {
       `Drop-off: ${data.get("dropoff")}`,
       `Date/time: ${data.get("datetime")}`,
       `Passengers: ${data.get("passengers")}`,
+      `Payment: ${data.get("payment")}`,
+      `Priority support: ${data.get("priority")}`,
       `Requirements: ${data.get("requirements") || "None provided"}`
     ].join("\n");
 
     const status = document.querySelector("#form-status");
-    const subject = encodeURIComponent("Taxi booking enquiry");
+    const subject = encodeURIComponent("Melbourne taxi booking enquiry");
     const body = encodeURIComponent(message);
     const whatsapp = `https://wa.me/610400000000?text=${body}`;
     const email = `mailto:bookings@affordablemaxitaxi.com.au?subject=${subject}&body=${body}`;

@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const pages = readdirSync(".").filter((file) => file.endsWith(".html"));
 const failures = [];
@@ -12,7 +12,10 @@ for (const page of pages) {
     ["skip link", /class="skip-link"/i],
     ["heading", /<h1[\s>]/i],
     ["stylesheet", /href="styles\.css"/i],
-    ["script", /src="script\.js"/i]
+    ["script", /src="script\.js"/i],
+    ["Melbourne copy", /Melbourne/i],
+    ["payment copy", /cards accepted|Card payment|All cards/i],
+    ["priority copy", /NDIS|TAC|WorkSafe/i]
   ];
 
   for (const [label, pattern] of checks) {
@@ -22,6 +25,8 @@ for (const page of pages) {
   const imgTags = [...html.matchAll(/<img\b[^>]*>/gi)];
   for (const [tag] of imgTags) {
     if (!/\salt=/.test(tag)) failures.push(`${page}: image missing alt text`);
+    const src = tag.match(/\ssrc="([^"]+)"/i)?.[1];
+    if (src && !existsSync(src)) failures.push(`${page}: missing image asset ${src}`);
   }
 }
 
@@ -35,4 +40,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log(`Validated ${pages.length} HTML pages plus shared CSS.`);
+console.log(`Validated ${pages.length} HTML pages, shared CSS, and local image assets.`);

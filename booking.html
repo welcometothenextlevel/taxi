@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Book a Taxi | Affordable Maxi & Wheelchair Taxi Service</title>
-    <meta name="description" content="Request a maxi taxi or wheelchair-accessible taxi booking with pickup, drop-off, date, passenger count and accessibility requirements.">
+    <title>Book a Melbourne Taxi | Affordable Maxi & Wheelchair Taxi Service</title>
+    <meta name="description" content="Request a Melbourne maxi taxi or wheelchair-accessible taxi booking. All cards accepted. NDIS, TAC and WorkSafe customers welcome with priority.">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -14,16 +14,14 @@
       <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AM</span><span><strong>Affordable Maxi</strong><small>& Wheelchair Taxi Service</small></span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="sr-only">Open menu</span><span></span><span></span><span></span></button>
-        <div class="nav-menu" id="site-menu">
-          <a href="index.html">Home</a><a href="services.html">Services</a><a aria-current="page" href="booking.html">Booking</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="nav-call" href="tel:+610400000000">Call 04XX XXX XXX</a>
-        </div>
+        <div class="nav-menu" id="site-menu"><a href="index.html">Home</a><a href="services.html">Services</a><a aria-current="page" href="booking.html">Booking</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="nav-call" href="tel:+610400000000">Call 04XX XXX XXX</a></div>
       </nav>
     </header>
     <main id="main">
       <section class="page-hero section">
         <p class="eyebrow">Booking enquiry</p>
-        <h1>Request a taxi booking.</h1>
-        <p>Use the form for planned trips, accessibility details and group transport. For urgent bookings, call or message on WhatsApp.</p>
+        <h1>Request a Melbourne taxi booking.</h1>
+        <p>Use the form for planned trips, accessibility details, group transport, NDIS, TAC or WorkSafe priority needs. For urgent bookings, call or message on WhatsApp.</p>
       </section>
 
       <section class="section booking-layout">
@@ -31,11 +29,27 @@
           <div class="form-grid">
             <label>Name <input required name="name" autocomplete="name" type="text" placeholder="Your name"></label>
             <label>Phone <input required name="phone" autocomplete="tel" type="tel" placeholder="04XX XXX XXX"></label>
-            <label>Pickup location <input required name="pickup" autocomplete="street-address" type="text" placeholder="Pickup address or suburb"></label>
+            <label>Pickup location <input required name="pickup" autocomplete="street-address" type="text" placeholder="Pickup address or Melbourne suburb"></label>
             <label>Drop-off location <input required name="dropoff" type="text" placeholder="Destination address or suburb"></label>
             <label>Date and time <input required name="datetime" type="datetime-local"></label>
             <label>Passenger count <input required name="passengers" type="number" min="1" max="11" placeholder="Number of passengers"></label>
-            <label class="full-field">Wheelchair or mobility requirements <textarea name="requirements" rows="5" placeholder="Tell us about wheelchair access, mobility aids, luggage, extra time, or other needs."></textarea></label>
+            <label>Payment method
+              <select name="payment">
+                <option>Card payment</option>
+                <option>NDIS customer</option>
+                <option>TAC customer</option>
+                <option>WorkSafe customer</option>
+              </select>
+            </label>
+            <label>Priority support
+              <select name="priority">
+                <option>No priority support needed</option>
+                <option>NDIS priority customer</option>
+                <option>TAC priority customer</option>
+                <option>WorkSafe priority customer</option>
+              </select>
+            </label>
+            <label class="full-field">Wheelchair or mobility requirements <textarea name="requirements" rows="5" placeholder="Tell us about wheelchair access, mobility aids, luggage, extra time, account details, or other needs."></textarea></label>
           </div>
           <fieldset>
             <legend>Preferred service</legend>
@@ -48,17 +62,18 @@
 
         <aside class="booking-aside" aria-labelledby="fast-booking">
           <h2 id="fast-booking">Faster alternatives</h2>
-          <p>Need a quicker reply? Use phone or WhatsApp and include pickup, drop-off, time and wheelchair needs.</p>
+          <p>Need a quicker reply? Use phone or WhatsApp and include pickup, drop-off, time, wheelchair needs and whether you are an NDIS, TAC or WorkSafe customer.</p>
           <a class="button button-dark" href="tel:+610400000000">Call 04XX XXX XXX</a>
-          <a class="button button-secondary" href="https://wa.me/610400000000?text=Hello%2C%20I%27d%20like%20to%20book%20a%20taxi." target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="button button-secondary" href="https://wa.me/610400000000?text=Hello%2C%20I%27d%20like%20to%20book%20a%20Melbourne%20taxi." target="_blank" rel="noopener">Message on WhatsApp</a>
           <dl class="contact-list">
-            <div><dt>Hours</dt><dd>24/7 pre-booked transport</dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:bookings@affordablemaxitaxi.com.au">bookings@affordablemaxitaxi.com.au</a></dd></div>
+            <div><dt>Payment</dt><dd>All major cards accepted</dd></div>
+            <div><dt>Priority</dt><dd>NDIS, TAC and WorkSafe customers welcome</dd></div>
+            <div><dt>Area</dt><dd>Melbourne and surrounding suburbs</dd></div>
           </dl>
         </aside>
       </section>
     </main>
-    <footer class="footer"><div><strong>Affordable Maxi & Wheelchair Taxi Service</strong><p>Professional maxi taxi and wheelchair-accessible transport.</p></div><div class="footer-links"><a href="tel:+610400000000">04XX XXX XXX</a><a href="mailto:bookings@affordablemaxitaxi.com.au">bookings@affordablemaxitaxi.com.au</a><a href="contact.html">Contact</a></div></footer>
+    <footer class="footer"><div><strong>Affordable Maxi & Wheelchair Taxi Service</strong><p>Professional Melbourne maxi taxi and wheelchair-accessible transport.</p></div><div class="footer-links"><a href="tel:+610400000000">04XX XXX XXX</a><a href="mailto:bookings@affordablemaxitaxi.com.au">bookings@affordablemaxitaxi.com.au</a><a href="contact.html">Contact</a></div></footer>
     <div class="mobile-action-bar" aria-label="Quick booking actions"><a href="tel:+610400000000">Call</a><a href="https://wa.me/610400000000" target="_blank" rel="noopener">WhatsApp</a></div>
   </body>
 </html>
